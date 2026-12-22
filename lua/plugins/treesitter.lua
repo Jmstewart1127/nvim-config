@@ -48,6 +48,9 @@ return {
         "query",
         "vim",
         "vimdoc",
+	"elixir",
+	"heex",
+	"eex"
       },
       highlight = {
         enable = true,
